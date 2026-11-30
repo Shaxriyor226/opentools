@@ -1,0 +1,22 @@
+{
+  "name": "opentools",
+  "version": "0.8.0",
+  "description": "100 free local browser utilities",
+  "main": "app.js",
+  "scripts": {
+    "test": "node test.cjs && node test-v02.cjs && node test-v03.cjs && node test-v04.cjs && node test-ui.cjs && node test-release.cjs && node test-security.cjs",
+    "test:cross": "node test-cross.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "pdf-lib": "1.17.1",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1",
+    "puppeteer": "25.19.0"
+  }
+}

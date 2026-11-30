@@ -1,0 +1,402 @@
+[
+  {
+    "name": "JSON formatter",
+    "desc": "Format and validate JSON."
+  },
+  {
+    "name": "JSON minifier",
+    "desc": "Compact valid JSON."
+  },
+  {
+    "name": "Base64 encoder",
+    "desc": "Encode Unicode text."
+  },
+  {
+    "name": "Base64 decoder",
+    "desc": "Decode Base64 text."
+  },
+  {
+    "name": "URL encoder",
+    "desc": "Encode URL component."
+  },
+  {
+    "name": "URL decoder",
+    "desc": "Decode URL component."
+  },
+  {
+    "name": "Text statistics",
+    "desc": "Count words, characters and lines."
+  },
+  {
+    "name": "Case converter",
+    "desc": "Convert text to upper or lower case."
+  },
+  {
+    "name": "Unique lines",
+    "desc": "Remove duplicate lines, preserving order."
+  },
+  {
+    "name": "Sort lines",
+    "desc": "Sort text lines alphabetically."
+  },
+  {
+    "name": "UUID generator",
+    "desc": "Generate a random version 4 UUID."
+  },
+  {
+    "name": "Password generator",
+    "desc": "Generate a cryptographically random password."
+  },
+  {
+    "name": "Percentage calculator",
+    "desc": "Calculate a percentage of a number."
+  },
+  {
+    "name": "SHA-256 hash",
+    "desc": "Hash text locally (HTTPS or localhost required)."
+  },
+  {
+    "name": "Image converter",
+    "desc": "Convert images to PNG, JPEG or WebP; re-encoding removes original metadata."
+  },
+  {
+    "name": "URL parser",
+    "desc": "Inspect URL components locally."
+  },
+  {
+    "name": "HTML escape",
+    "desc": "Escape text for HTML."
+  },
+  {
+    "name": "Reverse text",
+    "desc": "Reverse Unicode code points."
+  },
+  {
+    "name": "Trim lines",
+    "desc": "Remove surrounding whitespace from each line."
+  },
+  {
+    "name": "Remove empty lines",
+    "desc": "Remove blank lines."
+  },
+  {
+    "name": "Temperature converter",
+    "desc": "Convert Celsius and Fahrenheit."
+  },
+  {
+    "name": "Length converter",
+    "desc": "Convert between meters, kilometers, miles and feet."
+  },
+  {
+    "name": "Hex encoder",
+    "desc": "Encode UTF-8 text as hexadecimal."
+  },
+  {
+    "name": "Hex decoder",
+    "desc": "Decode UTF-8 hexadecimal."
+  },
+  {
+    "name": "Random number",
+    "desc": "Generate a secure random integer from 0 to 999999."
+  },
+  {
+    "name": "Character frequency",
+    "desc": "Count characters."
+  },
+  {
+    "name": "Word frequency",
+    "desc": "Count words ignoring case."
+  },
+  {
+    "name": "Slug generator",
+    "desc": "Generate URL-friendly slugs."
+  },
+  {
+    "name": "Title case",
+    "desc": "Capitalize each word."
+  },
+  {
+    "name": "Collapse whitespace",
+    "desc": "Normalize whitespace."
+  },
+  {
+    "name": "Line numbers",
+    "desc": "Add line numbers."
+  },
+  {
+    "name": "Reverse lines",
+    "desc": "Reverse line order."
+  },
+  {
+    "name": "Text to JSON string",
+    "desc": "Escape text as JSON."
+  },
+  {
+    "name": "JSON string to text",
+    "desc": "Decode a JSON string."
+  },
+  {
+    "name": "Binary encoder",
+    "desc": "Encode UTF-8 bytes."
+  },
+  {
+    "name": "Binary decoder",
+    "desc": "Decode UTF-8 bytes."
+  },
+  {
+    "name": "Decimal to hex",
+    "desc": "Convert safe nonnegative integers."
+  },
+  {
+    "name": "Hex to decimal",
+    "desc": "Convert hexadecimal integers."
+  },
+  {
+    "name": "Seconds to duration",
+    "desc": "Format elapsed seconds."
+  },
+  {
+    "name": "Unix timestamp to ISO",
+    "desc": "Convert Unix seconds to UTC."
+  },
+  {
+    "name": "ISO to Unix timestamp",
+    "desc": "Convert explicit UTC ISO timestamps."
+  },
+  {
+    "name": "Weight converter",
+    "desc": "Convert kg and lb."
+  },
+  {
+    "name": "Speed converter",
+    "desc": "Convert km/h and mph."
+  },
+  {
+    "name": "Area converter",
+    "desc": "Convert square meters and square feet."
+  },
+  {
+    "name": "Average calculator",
+    "desc": "Average comma-separated numbers."
+  },
+  {
+    "name": "Discount calculator",
+    "desc": "Calculate final price after discount."
+  },
+  {
+    "name": "Tip calculator",
+    "desc": "Calculate total with tip."
+  },
+  {
+    "name": "RGB to HEX",
+    "desc": "Convert RGB values to a color code."
+  },
+  {
+    "name": "QR code generator",
+    "desc": "Create a QR code locally and download SVG."
+  },
+  {
+    "name": "PDF extract pages",
+    "desc": "Extract a continuous page range from a PDF."
+  },
+  {
+    "name": "Remove spaces",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Remove digits",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Keep digits",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Remove punctuation",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Normalize Unicode",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Sentence case",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Snake case",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Kebab case",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Camel case",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "ROT13",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Markdown quote",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Markdown bullet list",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Lines to CSV",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Lines to JSON array",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "JSON array to lines",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Word reversal",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "UTF-8 byte count",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "HTML entity decoder",
+    "desc": "Process text locally."
+  },
+  {
+    "name": "Meters to feet",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Feet to meters",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Liters to US gallons",
+    "desc": "Convert units."
+  },
+  {
+    "name": "US gallons to liters",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Inches to centimeters",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Centimeters to inches",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Hours to minutes",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Minutes to seconds",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Days to hours",
+    "desc": "Convert units."
+  },
+  {
+    "name": "MiB to bytes",
+    "desc": "Convert units."
+  },
+  {
+    "name": "GiB to MiB",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Radians to degrees",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Degrees to radians",
+    "desc": "Convert units."
+  },
+  {
+    "name": "Square",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Cube",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Square root",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Absolute value",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Round number",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Floor number",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Ceiling number",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Natural logarithm",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Log base 10",
+    "desc": "Calculate a number."
+  },
+  {
+    "name": "Sum",
+    "desc": "Analyze comma-separated numbers."
+  },
+  {
+    "name": "Minimum",
+    "desc": "Analyze comma-separated numbers."
+  },
+  {
+    "name": "Maximum",
+    "desc": "Analyze comma-separated numbers."
+  },
+  {
+    "name": "Median",
+    "desc": "Analyze comma-separated numbers."
+  },
+  {
+    "name": "Range",
+    "desc": "Analyze comma-separated numbers."
+  },
+  {
+    "name": "PDF merge",
+    "desc": "Merge PDFs locally, in selected order."
+  },
+  {
+    "name": "PDF page count",
+    "desc": "Count pages locally."
+  },
+  {
+    "name": "PDF optimize",
+    "desc": "Rewrite PDF using object streams; size reduction is not guaranteed."
+  },
+  {
+    "name": "Image resize",
+    "desc": "Resize image proportionally by width."
+  },
+  {
+    "name": "Image compress",
+    "desc": "Re-encode image as JPEG at chosen quality."
+  }
+]
